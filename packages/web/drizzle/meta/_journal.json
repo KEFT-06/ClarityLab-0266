@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1795510556384,
+      "tag": "0000_secret_fallen_one",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1795613586401,
+      "tag": "0001_red_mach_iv",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1795613842994,
+      "tag": "0002_complete_iron_fist",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1795613959944,
+      "tag": "0003_first_living_mummy",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1795679585766,
+      "tag": "0004_loud_vance_astro",
+      "breakpoints": true
+    }
+  ]
+}

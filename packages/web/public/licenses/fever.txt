@@ -1,0 +1,9 @@
+ClarityLab — FEVER text-only baseline 1.0
+Dataset: FEVER, Thorne, Vlachos, Christodoulopoulos and Mittal, 2018.
+Publication: https://aclanthology.org/N18-1074/
+Dataset: https://fever.ai/dataset/fever.html
+Original terms: https://fever.ai/download/fever/license.html
+Annotations incorporate Wikipedia material, subject to applicable Wikipedia article licenses, or CC BY-SA 3.0 when unavailable. Comply with all applicable original terms.
+CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/
+Modifications: excludes NOT ENOUGH INFO; normalized deduplication across official splits; TF-IDF features and balanced logistic regression; no evidence retrieval. Model coefficients, vocabulary and evaluation produced by ClarityLab are offered under CC BY-SA 3.0; this does not override original third-party rights. No warranty. Commercial use requires compliance, attribution and applicable share-alike conditions. Legal review not completed.
+Reproduce: python ml/train_fever.py with scikit-learn 1.9.1. Dataset files downloaded from official FEVER URLs train.jsonl, paper_dev.jsonl, paper_test.jsonl.

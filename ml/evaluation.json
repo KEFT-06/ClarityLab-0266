@@ -1,0 +1,49 @@
+{
+  "name": "Multinomial Naive Bayes",
+  "version": "1.0.0",
+  "corpus": "SpamAssassin public corpus (2002\u20132003)",
+  "source": "https://spamassassin.apache.org/old/publiccorpus/readme.html",
+  "trainCount": 2556,
+  "testCount": 640,
+  "totalCount": 3196,
+  "vocabularySize": 18000,
+  "threshold": 0.95,
+  "report": {
+    "0": {
+      "precision": 0.9474605954465849,
+      "recall": 0.9944852941176471,
+      "f1-score": 0.9704035874439462,
+      "support": 544.0
+    },
+    "1": {
+      "precision": 0.9565217391304348,
+      "recall": 0.6875,
+      "f1-score": 0.8,
+      "support": 96.0
+    },
+    "accuracy": 0.9484375,
+    "macro avg": {
+      "precision": 0.9519911672885099,
+      "recall": 0.8409926470588236,
+      "f1-score": 0.8852017937219732,
+      "support": 640.0
+    },
+    "weighted avg": {
+      "precision": 0.9488197669991625,
+      "recall": 0.9484375,
+      "f1-score": 0.9448430493273541,
+      "support": 640.0
+    }
+  },
+  "confusionMatrix": [
+    [
+      541,
+      3
+    ],
+    [
+      30,
+      66
+    ]
+  ],
+  "limitations": "Corpus ancien, anglais, s\u00e9paration al\u00e9atoire apr\u00e8s d\u00e9duplication exacte. Pas de validation prospective ni par source. Scores non calibr\u00e9s. Ne d\u00e9tecte pas toutes les menaces ni le phishing."
+}

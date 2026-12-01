@@ -1,0 +1,297 @@
+.verity-hero {
+  padding-bottom: 60px;
+}
+.verity-chain {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 38px 0;
+  color: #b9a281;
+}
+.verity-chain > span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #8a745544;
+  padding: 16px 20px;
+  border-radius: 10px;
+  background: #2e251888;
+  font-size: 11px;
+}
+.verity-disclaimer {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 30px;
+  border-bottom: 1px solid #907a5b33;
+  background: #42362544;
+  font-size: 10px;
+  color: #c5b59f;
+  line-height: 1.9;
+}
+.verity-disclaimer svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+.verity-analysis {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.verity-input,
+.verity-result {
+  padding: 35px;
+  min-width: 0;
+}
+.verity-input {
+  border-right: 1px solid #fffdf810;
+}
+.verity-input h3 {
+  margin-top: 18px;
+}
+.verity-input > label {
+  display: block;
+  font-size: 11px;
+  margin: 24px 0 10px;
+  color: #cbbba4;
+}
+.verity-input textarea {
+  width: 100%;
+  min-height: 200px;
+  resize: vertical;
+  background: #19140d;
+  border: 1px solid #79644666;
+  border-radius: 9px;
+  padding: 18px;
+  color: #e2d6c6;
+  font-size: 12px;
+  line-height: 1.8;
+  outline: none;
+}
+.verity-input textarea:focus {
+  border-color: #c6b091;
+}
+.verity-input-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 9px;
+  color: #98866d;
+  margin: 14px 0 24px;
+}
+.verity-input > .primary {
+  width: 100%;
+  justify-content: center;
+}
+.verity-empty {
+  text-align: center;
+  padding: 70px 5px;
+  color: #bea685;
+}
+.verity-empty > svg {
+  margin: 0 auto 22px;
+}
+.verity-result > h3 {
+  margin-top: 18px;
+  font-size: 20px;
+}
+.neutral-signal {
+  color: #cdc1af;
+}
+.lexical-signal {
+  color: #dbccb8;
+}
+.verity-score {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin: 24px 0 18px;
+}
+.verity-score > strong {
+  font-size: 42px;
+  line-height: 1;
+  color: #e3d8c8;
+  font-weight: 500;
+}
+.verity-score small {
+  font-size: 19px;
+}
+.verity-score > span {
+  font-size: 9px;
+  color: #ad9b81;
+  line-height: 1.8;
+}
+.verity-score-bar {
+  height: 5px;
+  background: #433725;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  overflow: hidden;
+}
+.verity-score-bar span {
+  display: block;
+  background: #c3ab8a;
+  height: 100%;
+}
+.verity-result h4 {
+  font-size: 11px;
+  margin: 22px 0 12px;
+}
+.verity-terms {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.verity-terms > span {
+  display: flex;
+  gap: 9px;
+  border: 1px solid #8c627d44;
+  padding: 6px 9px;
+  border-radius: 5px;
+  font-size: 10px;
+  color: #ddbad6;
+  background: #39203255;
+}
+.verity-terms small {
+  font-size: 8px;
+  opacity: 0.7;
+}
+.verity-terms > span.toward-true {
+  color: #d9cab5;
+  background: #3d312155;
+  border-color: #705e4455;
+}
+.verity-batch {
+  padding: 35px;
+}
+.verity-batch-controls {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin: 24px 0;
+}
+.verity-batch-controls label {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  max-width: 100%;
+}
+.verity-batch-controls input {
+  font-size: 10px;
+  max-width: 100%;
+  color: #b6a284;
+}
+.verity-batch .cm-table-scroll {
+  margin: 25px 0;
+}
+.verity-license {
+  padding: 22px;
+  background: #522f2022;
+  border: 1px solid #73543b55;
+  border-radius: 8px;
+  margin: 24px 0;
+}
+.verity-license strong {
+  font-size: 12px;
+  color: #d7b894;
+}
+.verity .model-view > .quiet {
+  margin: 10px 20px 10px 0;
+}
+.verity-checklist {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 60px;
+  padding: 40px 0 85px;
+}
+.verity-checklist h2 {
+  font-size: 31px;
+  line-height: 1.4;
+  margin: 20px 0;
+}
+.verity-checklist ol {
+  list-style: none;
+}
+.verity-checklist li {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 23px 0;
+  border-bottom: 1px solid #fffdf812;
+  font-size: 12px;
+  color: #c4b39b;
+}
+.verity-checklist li > span {
+  font-size: 10px;
+  color: #917a5b;
+}
+.verity-checklist li > svg {
+  flex-shrink: 0;
+  color: #c5ae8d;
+}
+@media (max-width: 700px) {
+  .verity-chain {
+    gap: 9px;
+    flex-wrap: wrap;
+    margin: 28px 0;
+  }
+  .verity-chain > span {
+    font-size: 9px;
+    padding: 11px 10px;
+    gap: 6px;
+  }
+  .verity-chain > span > svg {
+    width: 15px;
+  }
+  .verity-chain > svg {
+    width: 12px;
+  }
+  .verity-analysis {
+    grid-template-columns: 1fr;
+  }
+  .verity-input,
+  .verity-result {
+    padding: 24px;
+  }
+  .verity-input {
+    border-right: 0;
+    border-bottom: 1px solid #fffdf810;
+  }
+  .verity-disclaimer {
+    padding: 18px;
+    font-size: 9px;
+  }
+  .verity-score {
+    gap: 13px;
+  }
+  .verity-score > strong {
+    font-size: 36px;
+  }
+  .verity-input-meta {
+    flex-wrap: wrap;
+  }
+  .verity-empty {
+    padding: 35px 5px;
+  }
+  .verity-batch {
+    padding: 24px;
+  }
+  .verity-batch-controls {
+    gap: 15px;
+  }
+  .verity-checklist {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px 0 50px;
+  }
+  .verity-checklist h2 {
+    font-size: 28px;
+  }
+  .verity-checklist li {
+    font-size: 11px;
+  }
+  .verity-score > span {
+    font-size: 8px;
+  }
+}

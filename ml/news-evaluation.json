@@ -1,0 +1,124 @@
+{
+  "version": "fever-text-lr-1.0",
+  "name": "TF-IDF + régression logistique",
+  "corpus": "FEVER · affirmations dérivées de Wikipedia · 2018",
+  "source": "https://aclanthology.org/N18-1074/",
+  "datasetSource": "https://fever.ai/dataset/fever.html",
+  "license": "Annotations sous les conditions Wikipedia applicables ; CC BY-SA 3.0 lorsque ces conditions sont indisponibles. Attribution et partage à l’identique requis. Artefact dérivé distribué sous CC BY-SA 3.0, sans supprimer les droits applicables aux sources. Revue juridique préalable à toute exploitation.",
+  "authors": "James Thorne, Andreas Vlachos, Christos Christodoulopoulos, Arpit Mittal (2018)",
+  "trainCount": 102081,
+  "validation": {
+    "count": 6507,
+    "accuracy": 0.7258337175349624,
+    "report": {
+      "0": {
+        "precision": 0.6942455582073721,
+        "recall": 0.8057863958140966,
+        "f1-score": 0.7458689458689459,
+        "support": 3249.0
+      },
+      "1": {
+        "precision": 0.7693713450292398,
+        "recall": 0.6461019030079803,
+        "f1-score": 0.7023690357023691,
+        "support": 3258.0
+      },
+      "accuracy": 0.7258337175349624,
+      "macro avg": {
+        "precision": 0.7318084516183059,
+        "recall": 0.7259441494110385,
+        "f1-score": 0.7241189907856576,
+        "support": 6507.0
+      },
+      "weighted avg": {
+        "precision": 0.7318604058277264,
+        "recall": 0.7258337175349624,
+        "f1-score": 0.7240889078602312,
+        "support": 6507.0
+      }
+    },
+    "confusion": [
+      [
+        2618,
+        631
+      ],
+      [
+        1153,
+        2105
+      ]
+    ],
+    "selectiveCount": 3486,
+    "selectiveCoverage": 0.5357307514983863,
+    "selectiveAccuracy": 0.8009179575444636
+  },
+  "test": {
+    "count": 6568,
+    "accuracy": 0.7192448233861145,
+    "report": {
+      "0": {
+        "precision": 0.6883624056235356,
+        "recall": 0.8034032209054999,
+        "f1-score": 0.7414469994391475,
+        "support": 3291.0
+      },
+      "1": {
+        "precision": 0.7627429409607628,
+        "recall": 0.6347268843454379,
+        "f1-score": 0.692871419053964,
+        "support": 3277.0
+      },
+      "accuracy": 0.7192448233861145,
+      "macro avg": {
+        "precision": 0.7255526732921491,
+        "recall": 0.7190650526254689,
+        "f1-score": 0.7171592092465557,
+        "support": 6568.0
+      },
+      "weighted avg": {
+        "precision": 0.7254734004926119,
+        "recall": 0.7192448233861145,
+        "f1-score": 0.7172109798103037,
+        "support": 6568.0
+      }
+    },
+    "confusion": [
+      [
+        2644,
+        647
+      ],
+      [
+        1197,
+        2080
+      ]
+    ],
+    "selectiveCount": 3622,
+    "selectiveCoverage": 0.5514616321559074,
+    "selectiveAccuracy": 0.7824406405300939
+  },
+  "excludedLabels": [
+    "NOT ENOUGH INFO"
+  ],
+  "excludedCounts": {
+    "train": {
+      "excluded": 35639,
+      "duplicates": 7729
+    },
+    "valid": {
+      "excluded": 3333,
+      "duplicates": 159
+    },
+    "test": {
+      "excluded": 3333,
+      "duplicates": 98
+    }
+  },
+  "duplicatesRemoved": 7986,
+  "vocabularySize": 18000,
+  "majorityTestAccuracy": 0.5010657734470159,
+  "sharedTestSpeakers": 0,
+  "thresholds": [
+    0.35,
+    0.65
+  ],
+  "limitations": "Texte seul : aucune preuve Wikipedia consultée. Le score reflète des signaux lexicaux des annotations SUPPORTS/REFUTES, pas la vérité. NOT ENOUGH INFO exclu. Splits officiels dédupliqués, mais des entités et gabarits peuvent rester communs. Corpus ancien synthétique non représentatif des actualités. Scores non calibrés. Statistiques sélectives incluent les garde-fous de couverture, longueur et score."
+}
